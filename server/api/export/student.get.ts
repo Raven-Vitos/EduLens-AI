@@ -1,0 +1,11 @@
+export default defineEventHandler(async (event) => {
+  const u = requireUser(event)
+  const id = intParam(getQuery(event).studentId, 'studentId')
+  assertStudent(u, id)
+  const db = useDb()
+  const a = studentAnalytics(db, id)
+  if (!a) throw createError({ statusCode: 404 })
+  setHeader(event, 'content-type', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
+  setHeader(event, 'content-disposition', `attachment; filename="edulens_student_${a.student.code}.xlsx"`)
+  return studentWorkbook(a, listRecommendations(db, id, u.role === 'student'))
+})

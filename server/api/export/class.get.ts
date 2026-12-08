@@ -1,0 +1,13 @@
+export default defineEventHandler(async (event) => {
+  const u = requireUser(event, ['admin', 'teacher'])
+  const q = getQuery(event)
+  const classId = intParam(q.classId, 'classId'); const subjectId = intParam(q.subjectId, 'subjectId')
+  assertClass(u, classId)
+  assertSubjectFor(subjectId, { classId })
+  const { from, to } = readPeriod(q)
+  const d = classDashboard(useDb(), classId, subjectId, from, to)
+  if (!d) throw createError({ statusCode: 404 })
+  setHeader(event, 'content-type', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
+  setHeader(event, 'content-disposition', `attachment; filename="edulens_class_${classId}_${subjectId}.xlsx"`)
+  return classWorkbook(d)
+})

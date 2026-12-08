@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="EduLens AI — Видеть больше, чем оценки">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a4a"/><stop offset="1" stop-color="#1d5c8f"/></linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <g transform="translate(110 150)">
+    <circle r="62" fill="none" stroke="url(#lens)" stroke-width="12"/>
+    <line x1="44" y1="44" x2="92" y2="92" stroke="url(#lens)" stroke-width="14" stroke-linecap="round"/>
+    <rect x="-34" y="4" width="14" height="26" rx="3" fill="#f87171"/>
+    <rect x="-12" y="-14" width="14" height="44" rx="3" fill="#fbbf24"/>
+    <rect x="10" y="-34" width="14" height="64" rx="3" fill="#34d399"/>
+  </g>
+  <text x="250" y="130" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">EduLens AI</text>
+  <text x="252" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#cfe8ff">Видеть больше, чем оценки.</text>
+  <text x="252" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#9cc3e6">Алгоритмы считают · ИИ интерпретирует · Преподаватель принимает решения</text>
+  <g transform="translate(960 150)">
+    <rect x="-130" y="-52" width="260" height="104" rx="18" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-opacity="0.6"/>
+    <text x="0" y="16" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#5eead4">75% ≠ 75%</text>
+  </g>
+</svg>

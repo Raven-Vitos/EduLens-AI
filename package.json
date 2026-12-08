@@ -1,0 +1,40 @@
+{
+  "name": "edulens-ai",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "EduLens AI — видеть больше, чем оценки. Аналитика освоения тем и персональные рекомендации.",
+  "scripts": {
+    "dev": "node node_modules/nuxt/bin/nuxt.mjs dev",
+    "build": "node node_modules/nuxt/bin/nuxt.mjs build",
+    "start": "node --env-file-if-exists=.env .output/server/index.mjs",
+    "preview": "node node_modules/nuxt/bin/nuxt.mjs preview",
+    "postinstall": "node node_modules/nuxt/bin/nuxt.mjs prepare",
+    "test": "node node_modules/vitest/vitest.mjs run",
+    "typecheck": "node node_modules/nuxt/bin/nuxt.mjs prepare && node node_modules/vue-tsc/bin/vue-tsc.js -b --noEmit",
+    "db:reset": "node scripts/reset-db.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "lucide-vue-next": "^1.0.0",
+    "nuxt": "^4.7.1",
+    "papaparse": "^5.7.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/papaparse": "^5.5.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

@@ -1,0 +1,16 @@
+node_modules
+.nuxt
+.output
+.data
+.env
+.env.*
+!.env.example
+*.log
+dist
+~$*
+
+# release hygiene
+*.docx
+docs/screenshots/*.jpg
+*.sqlite
+*.sqlite-*
