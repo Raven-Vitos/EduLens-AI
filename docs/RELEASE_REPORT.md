@@ -20,11 +20,11 @@
 - Публичный сервер не развёртывался.
 
 ## Git
-Ветка `master`, коммит `release: EduLens AI 0.1.1 hackathon MVP`.
+Ветка `main` (отслеживает `origin/main`), коммит `release: EduLens AI 0.1.1 hackathon MVP`.
 
 ## GitHub
-- Репозиторий: _заполняется после публикации_
-- Релиз: _заполняется после публикации_
+- Репозиторий: https://github.com/Raven-Vitos/EduLens-AI (public)
+- Релиз: https://github.com/Raven-Vitos/EduLens-AI/releases/tag/v0.1.1
 
 ## Известные ограничения
 См. README → «Ограничения MVP» и `docs/STABILIZATION_REPORT.md` (UI-05 — частичная локализация, UX-01 — компоновка `/demo` на 1366×768).
