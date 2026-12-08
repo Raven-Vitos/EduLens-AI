@@ -100,6 +100,8 @@ npm start          # http://localhost:3000
 # режим разработки: npm run dev
 ```
 
+**Windows, одним кликом:** запустите `start.cmd` — он установит зависимости и соберёт проект при первом запуске, затем откроет `/demo`. Варианты: `start.cmd rebuild`, `start.cmd reset`.
+
 База `.data/edulens.sqlite` создаётся автоматически и заполняется синтетическими данными. Сброс: `npm run db:reset`. Подробнее — [docs/QUICK_START.md](docs/QUICK_START.md).
 
 ## Демонстрационные учётные записи

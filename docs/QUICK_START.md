@@ -1,6 +1,6 @@
 # Быстрый старт — EduLens AI 0.1.1
 
-1. Установите Node.js ≥ 22.13.
+1. Установите Node.js ≥ 22.13. На Windows можно просто дважды щёлкнуть `start.cmd` и пропустить шаги 2–3.
 2. `npm install` (если npm запросит разрешение на install-script esbuild: `npm install-scripts approve esbuild`).
 3. `npm run build && npm start` → http://localhost:3000. Режим разработки: `npm run dev`.
 4. Откройте `/demo` — сценарий «75% ≠ 75%» без входа.
